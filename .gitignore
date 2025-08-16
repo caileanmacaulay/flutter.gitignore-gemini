@@ -1,0 +1,63 @@
+#
+# Flutter
+#
+.dart_tool/
+.idea/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.gradle/
+.android/
+.ios/
+
+# Build results
+/build/
+
+# Local configuration
+# (e.g. Android SDK location)
+# This file is typically used for local development settings
+# and should not be committed to version control.
+local.properties
+
+#
+# Platform-specific ignores
+#
+# Android
+#
+/android/.gradle
+/android/build/
+/android/app/build/
+/android/app/.cxx/
+/android/app/.cxx-gen/
+/android/app/src/main/assets/flutter_assets/
+/android/app/src/main/assets/flutter_assets/isolate_snapshot_data
+/android/app/src/main/assets/flutter_assets/kernel_blob.bin
+/android/app/src/main/assets/flutter_assets/vm_snapshot_data
+
+#
+# iOS
+#
+/ios/Flutter/Generated.xcconfig
+/ios/Pods/
+/ios/.symlinks/
+/ios/DerivedData/
+/ios/.xccurrentversion
+/ios/Runner.xcodeproj/project.xcworkspace/
+/ios/Runner.xcodeproj/xcuserdata/
+/ios/Runner.xcodeproj/xcshareddata/
+/ios/Runner.xcodeproj/xcshareddata/xcschemes/
+/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+
+#
+# Web
+#
+/web/main.dart.js
+/web/main.dart.js.map
+
+#
+# Other
+#
+# A custom ignore file can be created if you need to ignore additional
+# files that are specific to your local setup, e.g.
+# .localignore
+#
